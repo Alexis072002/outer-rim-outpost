@@ -1,0 +1,10 @@
+@mixin panel-surface {
+  background: var(--color-surface);
+  border: 1px solid rgba(201, 168, 76, 0.2);
+  border-radius: 8px;
+}
+
+@mixin title-text {
+  font-family: var(--font-title);
+  letter-spacing: 0.04em;
+}

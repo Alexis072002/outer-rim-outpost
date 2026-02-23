@@ -1,0 +1,24 @@
+.board {
+  display: grid;
+  gap: var(--space-6);
+}
+
+.board__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.board__content {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+article {
+  min-height: 160px;
+  padding: var(--space-4);
+  background: var(--color-surface);
+  border: 1px solid rgba(201, 168, 76, 0.2);
+  border-radius: 8px;
+}

@@ -1,0 +1,10 @@
+.ending {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: var(--space-8);
+  background: var(--color-surface);
+  border: 1px solid rgba(201, 168, 76, 0.24);
+  border-radius: 12px;
+  display: grid;
+  gap: var(--space-4);
+}
